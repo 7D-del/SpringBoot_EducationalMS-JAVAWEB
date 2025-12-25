@@ -1,0 +1,2 @@
+# SpringBoot_EducationalMS-JAVAWEB
+基于SpringBoot+Mybatis实现的教务管理系统
